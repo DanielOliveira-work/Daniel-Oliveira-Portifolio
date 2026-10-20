@@ -1,22 +1,13 @@
 <!DOCTYPE html>
-<html lang="pt-BR">
+<html lang="pt-BR" translate="no">
 <head>
   <meta charset="UTF-8">
+  <meta name="google" content="notranslate">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Brechó Jujuzinha | Daniel Oliveira</title>
-  <script>
-    (function() {
-      const t = localStorage.getItem('theme') || 'dark';
-      document.documentElement.setAttribute('data-theme', t);
-      document.documentElement.style.colorScheme = t;
-      document.addEventListener('DOMContentLoaded', function() {
-        const savedLang = localStorage.getItem('lang') || 'pt';
-        document.querySelectorAll('.lang-option').forEach(b => b.classList.toggle('is-active', b.getAttribute('data-lang') === savedLang));
-        document.body.setAttribute('data-theme', t);
-      });
-    })();
-  </script>
-  <link rel="stylesheet" href="styles.css?v=3">
+
+  <script src="preferences.js?v=13"></script>
+  <link rel="stylesheet" href="styles.css?v=13">
 </head>
 <body>
   <nav class="page-nav-bar">
@@ -24,21 +15,21 @@
       <div class="hero-meta">
         <span class="hero-badge" data-i18n="hero.badge">PORTFOLIO 2026</span>
         <span class="hero-progress" aria-hidden="true"><span class="hero-progress-bar"></span></span>
-        <span class="hero-tagline-meta">Arquitetando o <span style="color:#ff335c">amanhã</span></span>
+        <span class="hero-tagline-meta" data-i18n="tagline" data-i18n-html="true">Arquitetando o <span class="tagline-accent">amanhã</span></span>
       </div>
       <div class="hero-head-right">
-        <div class="lang-switch" role="group">
+        <div class="lang-switch" role="group" aria-label="Selecionar idioma" data-i18n="a11y.language" data-i18n-attr="aria-label">
           <button class="lang-option is-active" type="button" data-lang="pt" data-i18n="lang.pt">PT</button>
           <button class="lang-option" type="button" data-lang="en" data-i18n="lang.en">EN</button>
         </div>
-        <button class="theme-toggle" type="button" aria-label="Alternar tema" id="themeToggle">
+        <button class="theme-toggle" type="button" aria-label="Alternar tema" data-i18n="a11y.theme" data-i18n-attr="aria-label" id="themeToggle">
           <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"/></svg>
           <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
         </button>
       </div>
     </div>
     <div class="hero-nav">
-      <a href="projetos.html" class="back-btn">← Projetos</a>
+      <a href="projetos.html" class="back-btn" data-i18n="nav.projects">← Projetos</a>
       <a href="sobre.html" data-i18n="hero.nav.about">Sobre</a>
       <a href="projetos.html" data-i18n="hero.nav.gallery">Projetos</a>
       <a href="schedule.html" data-i18n="hero.nav.contacts">Contato</a>
@@ -47,7 +38,7 @@
 
   <div class="proj-detail-wrap">
     <div class="proj-detail-cover">
-      <img src="assets/Juju.png" alt="Brechó Jujuzinha" />
+      <img src="assets/Juju.webp" alt="Brechó Jujuzinha" width="3574" height="2052" decoding="async" loading="lazy" />
       <div class="proj-detail-cover-overlay">
         <span class="proj-detail-pill" data-i18n="projects.card4.pill">E-commerce · Moda</span>
         <h1 class="proj-detail-h1" data-i18n="projects.card4.title">Brechó Jujuzinha</h1>
@@ -88,6 +79,6 @@
       </a>
     </div>
   </footer>
-  <script src="script.js"></script>
+  <script src="script.js?v=13"></script>
 </body>
 </html>

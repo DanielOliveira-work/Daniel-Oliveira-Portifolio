@@ -2,6 +2,40 @@
 
 const translations = {
   pt: {
+    "about.summit.eyebrow": "Rio de Janeiro · 2026",
+    "about.summit.title": "Minha experiência no Web Summit",
+    "about.summit.story": "Em 2026, participei do Web Summit, no Rio de Janeiro. Foi uma oportunidade de aprender muito sobre tecnologia e também apresentar o Notion.",
+    "about.summit.notion.caption": "Apresentando o Notion",
+    "about.summit.notion.alt": "Daniel ao lado de uma tela com o Notion no Web Summit.",
+    "about.summit.painel.caption": "Web Summit Rio 2026",
+    "about.summit.painel.alt": "Painel iluminado com a marca Web Summit.",
+    "about.summit.daniel.caption": "Aprendizado e conexões",
+    "about.summit.daniel.alt": "Selfie de Daniel com um painel do Web Summit ao fundo.",
+
+    "tagline": "Arquitetando o <span class=\"tagline-accent\">amanhã</span>",
+    "a11y.language": "Selecionar idioma",
+    "a11y.theme": "Alternar tema",
+    "a11y.nav": "Menu principal",
+    "a11y.about": "Ver sobre mim",
+    "nav.home": "← Início",
+    "nav.projects": "← Projetos",
+    "gallery.title": "PROJETOS EM DESTAQUE",
+    "gallery.webdev": "DESIGN UI/UX / DESENVOLVIMENTO WEB",
+    "gallery.design": "DESIGN WEB",
+    "gallery.commerce": "E-COMMERCE / DESIGN",
+    "nexo.pill": "App · Controle Financeiro e Anotações",
+    "nexo.stack": "Desenvolvimento Web",
+    "nexo.type": "App de Controle Financeiro e Anotações",
+    "nexo.description": "O Nexo é um projeto de controle financeiro e anotações feito para simplificar a gestão do dia a dia, focando em usabilidade e organização prática das suas informações essenciais.",
+    "contact.whatsapp": "WhatsApp",
+    "schedule.form.submitWhatsapp": "Falar no WhatsApp",
+    "schedule.form.retry": "Abrir conversa no WhatsApp",
+    "schedule.form.status.success": "Conversa aberta! Envie a mensagem no WhatsApp para concluir o contato.",
+    "schedule.form.status.error": "Não foi possível abrir a conversa. Use o link abaixo para continuar no WhatsApp.",
+    "whatsapp.message": "Olá, me chamo {name}. Gostaria de falar sobre um projeto.",
+    "whatsapp.direct": "Olá! Gostaria de falar sobre um projeto.",
+    "slider.goto": "Ir para o slide",
+
     'hero.badge': 'PORTFOLIO 2026',
     'hero.step': '01<span class="divider"></span>03',
     'lang.pt': 'PT',
@@ -59,7 +93,6 @@ const translations = {
     'contact.title': 'Contato',
     'contact.github': 'GitHub',
     'contact.linkedin': 'LinkedIn',
-    'contact.email': 'Email',
 
     'footer.copy': '2026 Daniel Oliveira',
 
@@ -70,18 +103,43 @@ const translations = {
     'schedule.text.body': 'Marque uma consulta gratuita para combinarmos um projeto demo. Tudo começa com uma ideia. Talvez você queira abrir um negócio. Talvez você queira transformar um passatempo em algo mais sério. Ou talvez você tenha um projeto criativo para divulgar ao mundo. Seja o que for, o modo de contar sua história on-line faz toda a diferença.',
     'schedule.form.title': 'Dados para contato',
     'schedule.form.firstName': 'Nome*',
-    'schedule.form.lastName': 'Sobrenome',
-    'schedule.form.phone': 'Telefone*',
-    'schedule.form.email': 'E-mail (opcional)',
-    'schedule.form.preference': 'Como prefere ser contatado?',
-    'schedule.form.prefEmail': 'Email',
-    'schedule.form.prefWhatsapp': 'WhatsApp',
-    'schedule.form.submit': 'Enviar pedido',
-    'schedule.form.status.success': 'Pedido enviado com sucesso. Em breve entrarei em contato.',
-    'schedule.form.status.error': 'Não foi possível enviar seu pedido. Tente novamente em alguns minutos.',
     'schedule.form.status.validation': 'Preencha o nome para continuar.'
   },
   en: {
+    "about.summit.eyebrow": "Rio de Janeiro · 2026",
+    "about.summit.title": "My Web Summit experience",
+    "about.summit.story": "In 2026, I attended Web Summit in Rio de Janeiro. It was an opportunity to learn a lot about technology and also present Notion.",
+    "about.summit.notion.caption": "Presenting Notion",
+    "about.summit.notion.alt": "Daniel beside a screen showing Notion at Web Summit.",
+    "about.summit.painel.caption": "Web Summit Rio 2026",
+    "about.summit.painel.alt": "Illuminated display with the Web Summit logo.",
+    "about.summit.daniel.caption": "Learning and connections",
+    "about.summit.daniel.alt": "Selfie of Daniel with a Web Summit display in the background.",
+
+    "tagline": "Architecting <span class=\"tagline-accent\">tomorrow</span>",
+    "a11y.language": "Select language",
+    "a11y.theme": "Toggle theme",
+    "a11y.nav": "Main navigation",
+    "a11y.about": "Read about me",
+    "nav.home": "← Home",
+    "nav.projects": "← Projects",
+    "gallery.title": "FEATURED WORK",
+    "gallery.webdev": "UI/UX DESIGN / WEB DEVELOPMENT",
+    "gallery.design": "WEB DESIGN",
+    "gallery.commerce": "E-COMMERCE / DESIGN",
+    "nexo.pill": "App · Finance Management and Notes",
+    "nexo.stack": "Web Development",
+    "nexo.type": "Finance Management and Notes App",
+    "nexo.description": "Nexo is a finance management and notes project designed to simplify everyday tasks, focusing on usability and practical organization of essential information.",
+    "contact.whatsapp": "WhatsApp",
+    "schedule.form.submitWhatsapp": "Chat on WhatsApp",
+    "schedule.form.retry": "Open WhatsApp conversation",
+    "schedule.form.status.success": "Conversation opened! Send the message in WhatsApp to complete your contact.",
+    "schedule.form.status.error": "The conversation could not be opened. Use the link below to continue in WhatsApp.",
+    "whatsapp.message": "Hello, my name is {name}. I would like to discuss a project.",
+    "whatsapp.direct": "Hello! I would like to discuss a project.",
+    "slider.goto": "Go to slide",
+
     'hero.badge': 'PORTFOLIO 2026',
     'hero.step': '01<span class="divider"></span>03',
     'lang.pt': 'PT',
@@ -139,7 +197,6 @@ const translations = {
     'contact.title': 'Contact',
     'contact.github': 'GitHub',
     'contact.linkedin': 'LinkedIn',
-    'contact.email': 'Email',
 
     'footer.copy': '2026 Daniel Oliveira',
 
@@ -150,28 +207,39 @@ const translations = {
     'schedule.text.body': 'Book a free consultation so we can plan a demo project. It all starts with an idea. Maybe you want to start a business. Maybe you want to turn a hobby into something more serious. Or maybe you have a creative project to share with the world. Whatever it is, the way you tell your story online makes all the difference.',
     'schedule.form.title': 'Contact details',
     'schedule.form.firstName': 'First name*',
-    'schedule.form.lastName': 'Last name',
-    'schedule.form.phone': 'Phone*',
-    'schedule.form.email': 'E-mail (optional)',
-    'schedule.form.preference': 'How do you prefer to be contacted?',
-    'schedule.form.prefEmail': 'Email',
-    'schedule.form.prefWhatsapp': 'WhatsApp',
-    'schedule.form.submit': 'Send request',
-    'schedule.form.status.success': 'Request sent successfully. I will contact you soon.',
-    'schedule.form.status.error': 'Your request could not be sent. Please try again in a few minutes.',
     'schedule.form.status.validation': 'Please fill in your name to continue.'
   }
 };
 
-let currentLang = localStorage.getItem('lang') || 'pt';
-
-const EMAILJS_SERVICE_ID = 'service_lj0aixv';
-const EMAILJS_TEMPLATE_ID = 'template_i7kqjr3';
-const EMAILJS_PUBLIC_KEY = 'gOw9HU4lDh11J3jji';
+let currentLang = preferences.get('lang', 'pt') === 'en' ? 'en' : 'pt';
 
 function applyTranslations(lang) {
   const dict = translations[lang];
   if (!dict) return;
+  document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
+  document.querySelectorAll('.lang-option').forEach(button => {
+    const active = button.dataset.lang === lang;
+    button.classList.toggle('is-active', active);
+    button.setAttribute('aria-pressed', String(active));
+  });
+  document.querySelectorAll('a[href^="https://wa.me/"]:not([data-whatsapp-fallback])').forEach(link => {
+    link.href = 'https://wa.me/5511965746815?text=' + encodeURIComponent(dict['whatsapp.direct']);
+  });
+  const retry = document.querySelector('[data-whatsapp-fallback]');
+  if (retry && !retry.hidden) {
+    const name = document.querySelector('.form-grid').elements.firstName.value.trim();
+    retry.href = 'https://wa.me/5511965746815?text=' + encodeURIComponent(dict['whatsapp.message'].replace('{name}', name));
+  }
+  document.querySelectorAll('[data-status-key]').forEach(el => { el.textContent = dict[el.dataset.statusKey]; });
+  document.querySelectorAll('.slider-dot').forEach((dot, index) => dot.setAttribute('aria-label', `${dict['slider.goto']} ${index + 1}`));
+  const titles = {
+    'index.html': ['Portfólio', 'Portfolio'], 'sobre.html': ['Sobre', 'About'],
+    'projetos.html': ['Projetos', 'Projects'], 'schedule.html': ['Contato', 'Contact'],
+    'projeto-fotografia.html': ['Blog de Fotografia', 'Photography Blog'],
+    'projeto-brecho.html': ['Brechó Jujuzinha', 'Brechó Jujuzinha'], 'projeto-nexo.html': ['Nexo App', 'Nexo App']
+  };
+  const page = location.pathname.split('/').pop() || 'index.html';
+  if (titles[page]) document.title = `${titles[page][lang === 'pt' ? 0 : 1]} | Daniel Oliveira`;
 
   document.querySelectorAll('[data-i18n]').forEach((el) => {
     const key = el.getAttribute('data-i18n');
@@ -194,70 +262,53 @@ function applyTranslations(lang) {
 function setupScheduleForm() {
   const form = document.querySelector('.form-grid');
   if (!form) return;
-
-  const statusEl = document.querySelector('[data-form-status]');
-  const submitBtn = form.querySelector('.schedule-submit');
-
-  form.addEventListener('submit', (event) => {
+  form.hidden = false;
+  const status = form.querySelector('[data-form-status]');
+  const button = form.querySelector('[type="submit"]');
+  const fallback = form.querySelector('[data-whatsapp-fallback]');
+  let opening = false;
+  function feedback(key, error) {
+    status.dataset.statusKey = key;
+    status.textContent = translations[currentLang][key];
+    status.className = 'form-status ' + (error ? 'is-error' : 'is-success');
+  }
+  form.addEventListener('submit', event => {
     event.preventDefault();
-
-    const firstName = form.firstName?.value.trim();
-    const email = form.email?.value.trim();
-
-    if (!firstName) {
-      if (statusEl) {
-        statusEl.textContent = translations[currentLang]['schedule.form.status.validation'] || 'Preencha o nome para continuar.';
-        statusEl.className = 'form-status is-error';
-      }
+    if (opening || !form.reportValidity()) return;
+    const name = form.elements.firstName.value.trim();
+    if (!name) {
+      feedback('schedule.form.status.validation', true);
+      form.elements.firstName.focus();
       return;
     }
-
-    if (statusEl) {
-      statusEl.textContent = '';
-      statusEl.className = 'form-status';
+    const message = translations[currentLang]['whatsapp.message'].replace('{name}', name);
+    const url = 'https://wa.me/5511965746815?text=' + encodeURIComponent(message);
+    opening = true;
+    button.disabled = true;
+    fallback.href = url;
+    fallback.hidden = false;
+    // Open a blank tab first so a blocked popup can be detected reliably.
+    // Sever opener before navigating to the external service.
+    try {
+      const popup = window.open('about:blank', '_blank');
+      if (!popup) throw new Error('Popup blocked');
+      popup.opener = null;
+      popup.location.replace(url);
+      feedback('schedule.form.status.success', false);
+    } catch {
+      feedback('schedule.form.status.error', true);
     }
-    
-    // Construct WhatsApp message
-    let message = `Olá, me chamo ${firstName}. Gostaria de falar sobre um projeto.`;
-    if (email) {
-      message += ` Meu e-mail é ${email}.`;
-    }
-
-    // Capture lead via EmailJS
-    if (typeof emailjs !== 'undefined') {
-      emailjs.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, {
-        firstName: firstName,
-        email: email || 'Não informado',
-        message: message
-      }).catch(err => console.error('EmailJS Error:', err));
-    }
-
-    const encodedMessage = encodeURIComponent(message);
-    const whatsappUrl = `https://wa.me/5511965746815?text=${encodedMessage}`;
-    
-    // Open in new tab
-    window.open(whatsappUrl, '_blank');
+    status.focus();
+    window.setTimeout(() => { opening = false; button.disabled = false; }, 1500);
   });
 }
 
 function setupLangSwitch() {
-  const buttons = document.querySelectorAll('.lang-option');
-
-  // Restaura língua salva
-  const saved = localStorage.getItem('lang') || 'pt';
-  if (saved !== currentLang) {
-    currentLang = saved;
-    buttons.forEach((b) => b.classList.toggle('is-active', b.getAttribute('data-lang') === saved));
-  }
-
-  buttons.forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const lang = btn.getAttribute('data-lang');
-      if (lang === currentLang) return;
-      currentLang = lang;
-      localStorage.setItem('lang', lang);
-      buttons.forEach((b) => b.classList.toggle('is-active', b === btn));
-      applyTranslations(lang);
+  document.querySelectorAll('.lang-option').forEach(button => {
+    button.addEventListener('click', () => {
+      currentLang = button.dataset.lang === 'en' ? 'en' : 'pt';
+      preferences.set('lang', currentLang);
+      applyTranslations(currentLang);
     });
   });
 }
@@ -268,7 +319,7 @@ function setupSmoothScroll() {
       const target = btn.getAttribute('data-scroll');
       const el = document.querySelector(target);
       if (el) {
-        el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        el.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' });
       }
     });
   });
@@ -311,7 +362,7 @@ function setupSlider() {
       const dot = document.createElement('button');
       dot.type = 'button';
       dot.className = 'slider-dot';
-      dot.setAttribute('aria-label', `Ir para o slide ${index + 1}`);
+      dot.setAttribute('aria-label', `${translations[currentLang]['slider.goto']} ${index + 1}`);
       dot.addEventListener('click', () => goToSlide(index));
       dotsContainer.appendChild(dot);
     });
@@ -371,26 +422,16 @@ function setupSlider() {
 }
 
 function setupThemeToggle() {
-  const btn = document.getElementById('themeToggle');
-  if (!btn) return;
-
-  function applyTheme(theme) {
-    document.documentElement.setAttribute('data-theme', theme);
-    document.body.setAttribute('data-theme', theme);
-    document.documentElement.style.colorScheme = theme;
-    localStorage.setItem('theme', theme);
-  }
-
-  const saved = localStorage.getItem('theme') || 'dark';
-  applyTheme(saved);
-
-  btn.addEventListener('click', () => {
-    const current = document.documentElement.getAttribute('data-theme') || 'dark';
-    applyTheme(current === 'dark' ? 'light' : 'dark');
+  applyTheme(preferences.get('theme', 'dark'));
+  document.getElementById('themeToggle')?.addEventListener('click', () => {
+    const theme = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
+    applyTheme(theme);
+    preferences.set('theme', theme);
   });
 }
 
 function setupScrollReveal() {
+  if (!window.IntersectionObserver || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   const observerOptions = {
     root: null,
     rootMargin: '0px',
@@ -411,12 +452,28 @@ function setupScrollReveal() {
   });
 }
 
-window.addEventListener('DOMContentLoaded', () => {
+function initializePage() {
+  applyTranslations(currentLang);
   setupLangSwitch();
   setupSmoothScroll();
   setupScheduleForm();
   setupSlider();
   setupThemeToggle();
   setupScrollReveal();
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initializePage, { once: true });
+} else {
+  initializePage();
+}
+
+// A back/forward cached page can retain an older language selection.
+function restoreLanguage() {
+  currentLang = preferences.get('lang', 'pt') === 'en' ? 'en' : 'pt';
   applyTranslations(currentLang);
+}
+window.addEventListener('pageshow', restoreLanguage);
+window.addEventListener('storage', event => {
+  if (event.key === 'lang') restoreLanguage();
 });
