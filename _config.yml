@@ -1,0 +1,3 @@
+# O GitHub Pages usa o Jekyll, que ignora nomes com "_" se eles não estiverem aqui.
+include: ["_next", "_*", ".nojekyll"]
+exclude: ["codigo", "README.md"]
