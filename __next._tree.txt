@@ -1,0 +1,5 @@
+:HL["/Daniel-Oliveira-Portifolio/_next/static/chunks/3w8c5v57640kq.css","style"]
+:HL["/Daniel-Oliveira-Portifolio/_next/static/media/4cf231d25563e07b-s.p.2874ccu1_u7jf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Daniel-Oliveira-Portifolio/_next/static/media/b321c3467f72ab6d.p.2mx8o19a7jz1u.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+1:[["children",{"s":"__PAGE__","h":160}]]
+0:{"b":"WfHybhpyQkwyxLJlIQ_Rs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

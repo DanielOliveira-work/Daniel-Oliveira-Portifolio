@@ -1,0 +1,4 @@
+:HL["/Daniel-Oliveira-Portifolio/_next/static/chunks/3w8c5v57640kq.css","style"]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
+0:{"b":"WfHybhpyQkwyxLJlIQ_Rs","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
